@@ -1,0 +1,1 @@
+This wiki covers the **Community edition** of CrossLink. Found a mistake or something missing? [Open a Discussion](https://github.com/HotRiceNoodles/CrossLink/discussions) or [report a problem with the documentation](https://github.com/HotRiceNoodles/CrossLink/issues/new/choose).
