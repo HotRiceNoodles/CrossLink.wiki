@@ -1,3 +1,5 @@
+**English** · [中文](Troubleshooting_zh)
+
 # Troubleshooting
 
 Find the stage you are in, then look for your symptom. Each entry gives the cause and the fix. If you cannot find it, see [Where to get help](#where-to-get-help).

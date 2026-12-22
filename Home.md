@@ -1,3 +1,5 @@
+**English** · [中文](Home_zh)
+
 # CrossLink Wiki
 
 CrossLink is a self-hosted AI gateway. Keep the OpenAI or Anthropic SDK in your application. CrossLink sits between your application and the model providers: it translates between the two protocols, sends each request to a provider you chose, and switches to another one when the first fails.

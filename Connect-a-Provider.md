@@ -1,3 +1,5 @@
+**English** · [中文](Connect-a-Provider_zh)
+
 # Connect a provider
 
 This page adds one upstream provider and makes one of its models available under a name of your choice.

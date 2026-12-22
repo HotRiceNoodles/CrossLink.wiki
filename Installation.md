@@ -1,3 +1,5 @@
+**English** · [中文](Installation_zh)
+
 # Installation
 
 This page installs CrossLink on a fresh Linux machine with the installer script. For manual Docker Compose, building from source, systemd, nginx and Caddy, see [Deployment](https://github.com/HotRiceNoodles/CrossLink/blob/main/docs/deployment.md) in the repository.

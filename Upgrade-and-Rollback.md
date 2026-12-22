@@ -1,3 +1,5 @@
+**English** · [中文](Upgrade-and-Rollback_zh)
+
 # Upgrade and rollback
 
 Use `scripts/upgrade.sh` to update an install. Do not use a plain `docker compose up --build` for this. It does not back up the database, does not wait for the gateway to become healthy, and cannot undo a failed update.

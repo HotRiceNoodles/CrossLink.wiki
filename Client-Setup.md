@@ -1,3 +1,5 @@
+**English** · [中文](Client-Setup_zh)
+
 # Point your app at CrossLink
 
 Any client that lets you set a base URL and an API key can use CrossLink. This page gives the addresses and the settings for common clients.

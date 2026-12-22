@@ -1,3 +1,5 @@
+**English** · [中文](API-Keys-and-Permissions_zh)
+
 # Gateway keys and permissions
 
 CrossLink works with two kinds of keys. Keep them apart:

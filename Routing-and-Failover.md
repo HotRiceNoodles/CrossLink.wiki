@@ -1,3 +1,5 @@
+**English** · [中文](Routing-and-Failover_zh)
+
 # Routing and failover
 
 This page explains how CrossLink chooses a provider for a request, and what happens when that provider fails. It covers what the Community edition does. The internals are described in [Routing & Failover](https://github.com/HotRiceNoodles/CrossLink/blob/main/docs/routing-and-failover.md) and [Architecture](https://github.com/HotRiceNoodles/CrossLink/blob/main/docs/architecture.md) in the repository.
